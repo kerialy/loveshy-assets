@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "base_url": "https://raw.githubusercontent.com/kerialy/loveshy-assets/main/files",
+  "assets": [
+    {
+      "name": "dictionary.lrd",
+      "bytes": 10982430,
+      "sha256": "d17913e191b2d02e1932a104fef10050e2e33a389f0e8a5a329e5b81fddc0c18",
+      "url": "https://raw.githubusercontent.com/kerialy/loveshy-assets/main/files/dictionary.lrd"
+    },
+    {
+      "name": "SourceHanSans.otf",
+      "bytes": 16525348,
+      "sha256": "f6d8f7c60bf9663f371c46311b4894434f45b03fe4ecae0905bf17b6240ea601",
+      "url": "https://raw.githubusercontent.com/kerialy/loveshy-assets/main/files/SourceHanSans.otf"
+    },
+    {
+      "name": "LXGWWenKai.ttf",
+      "bytes": 25928940,
+      "sha256": "2d73eea94ad808999d90c0000c239a84a33b09d4bc6ab6c5b8bbf1eda8a7fc8b",
+      "url": "https://raw.githubusercontent.com/kerialy/loveshy-assets/main/files/LXGWWenKai.ttf"
+    }
+  ]
+}
